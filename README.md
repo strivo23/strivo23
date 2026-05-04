@@ -33,11 +33,7 @@ Backend & Full Stack Developer focused on building real-world applications using
 
 ---
 
-## 📊 GitHub Stats
 
-*(You can add this later if needed)*
-
----
 
 ## 📫 Connect with Me
 
